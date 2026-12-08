@@ -5,6 +5,10 @@ permalink: /updates
 description: "Recent papers, preprints, and research updates from Richard Stiskalek, cosmologist at the University of Oxford."
 ---
 
+## December 2026
+
+- **7 Dec** — Talk *The Hubble constant from a reconstructed local Universe: second-rung indicators and supernova selection* at the CosmoClub, ETH Zürich, Switzerland.
+
 ## September 2026
 
 - **24 Sep** — New preprint: *Two-rung ladder: H₀ from Tip of the Red Giant Branch and geometric anchors alone* (R. Stiskalek, H. Desmond, G. Lavaux) on arXiv. [arXiv:2609.29996](https://arxiv.org/abs/2609.29996)
