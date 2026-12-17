@@ -7,6 +7,7 @@ description: "Recent papers, preprints, and research updates from Richard Stiska
 
 ## December 2026
 
+- **17 Dec** — Talk *Measuring the Hubble constant with two-rung distance ladders* at CosmoGold 2026, the 42nd IAP Symposium, Institut d'Astrophysique de Paris, France.
 - **7 Dec** — Talk *The Hubble constant from a reconstructed local Universe: second-rung indicators and supernova selection* at the CosmoClub, ETH Zürich, Switzerland.
 
 ## September 2026
